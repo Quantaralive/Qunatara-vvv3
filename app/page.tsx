@@ -1,0 +1,1 @@
+export default function Home(){return(<div><h1>Benvenuto su QUANTARA</h1><p><a href='/bankroll'>Vai ai Bankroll</a></p></div>)}
